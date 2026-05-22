@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowery — Legal & Info</title>
+  <meta name="description" content="Flowery App — About Us, Terms and Conditions. A premium flower delivery experience." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .hero {
+      text-align: center;
+      padding: 60px 20px 32px;
+      animation: fadeInDown 0.6s ease-out;
+    }
+    .hero-logo {
+      font-size: 56px;
+      margin-bottom: 8px;
+      filter: drop-shadow(0 4px 12px rgba(210, 30, 106, 0.2));
+    }
+    .hero h1 {
+      font-size: 32px;
+      font-weight: 700;
+      color: #D21E6A;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .hero p {
+      font-size: 15px;
+      color: #888;
+      max-width: 400px;
+      margin: 0 auto;
+    }
+    .nav-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+    .nav-card {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(210, 30, 106, 0.06);
+      border-radius: 18px;
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      animation: fadeInUp 0.5s ease-out both;
+    }
+    .nav-card:nth-child(1) { animation-delay: 0.1s; }
+    .nav-card:nth-child(2) { animation-delay: 0.2s; }
+    .nav-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 48px rgba(210, 30, 106, 0.12);
+      border-color: rgba(210, 30, 106, 0.15);
+    }
+    .nav-card-icon {
+      width: 52px;
+      height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, rgba(210, 30, 106, 0.08), rgba(255, 107, 157, 0.1));
+      border-radius: 14px;
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+    .nav-card-content h2 {
+      font-size: 17px;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 4px;
+    }
+    .nav-card-content p {
+      font-size: 13px;
+      color: #999;
+      line-height: 1.5;
+    }
+    .nav-card-arrow {
+      margin-left: auto;
+      font-size: 18px;
+      color: #D21E6A;
+      opacity: 0.4;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .nav-card:hover .nav-card-arrow {
+      opacity: 1;
+      transform: translateX(4px);
+    }
+  </style>
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <div class="hero">
+    <div class="hero-logo">🌸</div>
+    <h1>Flowery</h1>
+    <p>Premium flower delivery — beauty, emotion & connection delivered to your doorstep.</p>
+  </div>
+
+  <nav class="nav-cards">
+    <a href="about.html" class="nav-card" id="nav-about">
+      <div class="nav-card-icon">💐</div>
+      <div class="nav-card-content">
+        <h2>About Us</h2>
+        <p>Our story, mission, and what makes Flowery special</p>
+      </div>
+      <span class="nav-card-arrow">→</span>
+    </a>
+    <a href="terms.html" class="nav-card" id="nav-terms">
+      <div class="nav-card-icon">📋</div>
+      <div class="nav-card-content">
+        <h2>Terms & Conditions</h2>
+        <p>Policies on purchases, delivery, refunds, and more</p>
+      </div>
+      <span class="nav-card-arrow">→</span>
+    </a>
+  </nav>
+
+  <footer class="page-footer">© 2025 Flowery Inc. All rights reserved.</footer>
+</body>
+</html>
